@@ -28,8 +28,8 @@ Ideas for Minutia and Stretch Goals (in no particular order):
 * Story (low priority):
     * The player experiences the story from another player's point of view, always out of reach of the real hero when it finally comes to the main Emerald storyline. His/her name is one of dozens and dozens on the list of champions or winners of badges. 
     * Edited dialog lines will be somewhat darker in tone, but never use swear words.
-    * The player and rival sprites will be edited to be "edgier" and darker.
-    * The rival will be rewritten to be more cold-hearted to his/her pokemon, and they will get attached to their starter. When the rival loses for the last time, their starter dies, and they will swear off pokemon battling forevermore.
+    * The player ~~and rival~~ sprites will be edited to be "edgier" and darker.
+    * ~~The rival will be rewritten to be more cold-hearted to his/her pokemon, and they will get attached to their starter.~~ When the rival loses for the last time, their starter dies, and they will swear off pokemon battling forevermore.
     * Wally wants to strive to the same goal as you. 
         * When you meet him in the cave and battle him, the moment you go to deal the final blow, Wally will jump out in front of the blast and forfeit, to save his precious Ralts. (If possible)
         * If it's possible to do, get a midi version of his ORAS theme and use that.
