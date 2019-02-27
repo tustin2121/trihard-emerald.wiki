@@ -90,22 +90,23 @@ Now that the roadblock is cleared, you'll find the kids from before outside, dis
 
 
 ### Petalburg
-When the player arrives in town, the gym is closed.
+When the player arrives in town, the exit to the west is blocked by Wally's mother, looking for him. She's positioned diagonal to the tree, and if the player walks on any side near her, she'll ask if you've seen Wally. Given a "yes", she'll ask you to go get him. Given a "no", she'll ask if you can find him. Either way she punts you back in the direction of town.
 
-When the player goes to leave town, they run into their rival and Wally coming back into town from the west. "Rival: Hey, {PLAYER}! How are you doing? This is Wally. He just faced down and caught his first Pokemon." [Yay?/So?] 
-* [Yay?]: "Rival: {PLAYER}! There's no need for that tone!" "Wally: Yeah! H-How many have *you* caught, m-m-mister??"
-* [So?]: "Wally: I-It's my first time!" "Rival: There's no need to be rude! Like you've caught many more..." 
+The sunglasses guy event is moved to just after this lady.
 
-[Game checks "Pokemon Caught stat". Branch: 0, 1-4, 5+]
-* [0]: Rival turns to Wally. "Rival: See, s/he's just pulling our leg."
-* [1-4]: "Rival: Only [X]? That's not very many. Wally will catch up quick."
-* [5+]: "Wally: Wh-?! I-?! [X] Pokemon already?! W-Well..."
+A man stands just outside Wally's aunt's house. He calls to her if she found him yet. This man blocks the doorway. "We're gonna be late..."
 
-"Wally: J-Just you wait, {PLAYER}! I'll be the b-best Pokemon trainer ever! I'll beat you! Then we'll see who's laughing!"
+The player eventually enters the gym. The leader inside will be talking with one of his trainers. The player can talk to him, though he rejects a battle with the trainer, asking explicitly "How many badges do you have? Come back when you have at least 4."
 
-Wally then runs into his house. Both the player and rival watch him go. The rival and player turn to look at each other breifly, because the rival moves off after him.
+Then Wally will appear and ask for a Pokemon. The leader will say they don't just give out Pokemon here. The player character will make a motion, which will direct the Leader's attention to him. "*You* want to help him get a Pokemon?" Wally will then run up to the player and thank him, and drag him along outside. 
 
-If the player goes into Wally's house, he's not there. His uncle will say that he's upstairs packing for Vanderturf with his friend, and that he shouldn't have any more guests right now.
+The scene with the catching tutorial will play out pretty much normally, except that Wally will be using the Pokemon in the player's first slot. (Copied over and perhaps given 0EVs and 0IVs across the board). There's a high probbility the Ralts will faint.
+
+[If Ralts faints:] When the game returns to the overworld, Wally is facing away from the camera. "Did I kill it?! Oh, no! It's still breathing! I'll nurse it back to health somehow! Com'on, little guy, we gotta get you to the Center!" He then runs away as fast as possible, leaving the player behind.
+
+[If Ralts is caught:] When the game returns to the overworld, Wally will be extatic and thank the player, and run off, leaving the player behind.
+
+The player regains control from this point. The gym will be empty when he returns. Wally's mother will be inside the Pokemon Center near Wally, who's either trying to heal the very hurt Ralts, or healing Ralts a bit for them to be ready to journey. The mother seems a little miffed about it.
 
 The man in sunglasses event is unaltered, save for a line change after he calls the player an ordinary kid. "Woah, alright, you're a Trainer! Calm down! I didn't mean anything by it." "I'm sorry to have taken your time. {SMALL}Jerk."
 
