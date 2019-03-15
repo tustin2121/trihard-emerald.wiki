@@ -1,6 +1,8 @@
 TriHard Emerald  
 A Nuzlocke for TwitchPlaysPokemon
 
+Note: This "initial pitch" is simply for reference. All of the below has been moved into issues in the main project and categorized accordingly.
+
 ***
 
 The following features must be implemented:
