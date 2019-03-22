@@ -72,6 +72,8 @@ The sunglasses guy event is moved to just after this lady.
 
 A man stands just outside Wally's aunt's house. He calls to her if she found him yet. This man blocks the doorway. "We're gonna be late..."
 
+To ensure the player's party is fully healed before entering the gym, the door will be locked if the party isn't fully healed. "There's a sign on the door. "Closed. Back in 6 hours." Might as well pass the time at the Pokemon Center." The center will also have someone explaining the time passing feature of sleeping at the center.
+
 The player eventually enters the gym. The leader inside will be talking with one of his trainers. The player can talk to him, though he rejects a battle with the trainer, asking explicitly "How many badges do you have? Come back when you have at least 4."
 
 Then Wally will appear and ask for a Pokemon. The leader will say they don't just give out Pokemon here. The player character will make a motion, which will direct the Leader's attention to him. "*You* want to help him get a Pokemon?" Wally will then run up to the player and thank him, and drag him along outside. 
