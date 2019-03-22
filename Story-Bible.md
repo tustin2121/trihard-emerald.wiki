@@ -49,4 +49,16 @@ The game takes place in an alternate world of Pokemon where Pokemon can and do d
 (Note: for the purposes of this overview, I will refer to the player character as male. But the player character can be either male or female.)
 
 * The protagonist moves into Littleroot, where he is difficult for everyone involved.
-    * It's stated here that he 
+    * The protagonist already has the running shoes and the phone by the time he leaves Littleroot.
+* Meets Team Aqua in the woods
+* Gets a badge from Roxanne
+* Gets a badge from Brawley
+* Stops off at Slateport
+* Gets a badge from Wattson
+* Gets a badge from Flannery
+* Gets a badge from Norman
+* Gets a badge from Winona
+* Gets a badge from Tate & Liz
+* Sees the Rayquaza story wrap up without his involvement.
+* Gets a badge from Juan
+
