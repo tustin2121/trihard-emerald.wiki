@@ -6,7 +6,7 @@ What follows is a scene-by-scene outline of all the bits of the TriHard Emerald 
 ### Littleroot
 The player character is moving to Hoenn from the Alola region. Before he was our protagonist, he was part of Team Skull, and still wears some of their attire. 
 
-The truck he's riding in the back of stops and he hops out to meet his dad, who directs him inside the house and sends him upstairs so he's out of the way of the movers. "Go set your clock or something. We crossed a half-dozen timezones, so it'll need it." If the pc comes down the stairs, the dad shouts from across the room to stay upstairs to stay out of the way.
+The truck he's riding in the back of stops and he hops out to meet his dad, who directs him inside the house and sends him upstairs so he's out of the way of the movers. "Go set your clock or something. We crossed a half-dozen timezones, so it'll need it." If the player comes down the stairs, the dad shouts from across the room to stay upstairs to stay out of the way.
 
 When the player has set the clock, the dad comes upstairs saying that the movers are done and that he can come down now.
 

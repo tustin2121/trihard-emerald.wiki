@@ -22,17 +22,23 @@ The game takes place in an alternate world of Pokemon where Pokemon can and do d
     * Are deliberately being difficult and edgy, to get attention from their parents and approval from their peers. 
         * Is not above helping out peers in trouble, or for doing good for a reward.
         * Will mellow over the course of the journey.
-    * Has an affinity for Team Aqua, to the point that he can "join" them during the story (sort of branching narrative).
-* ~~Wally~~ Timmy
-    * (Renamed due to being a different character, used the French name for Wally.)
-    * Wears shorts and a hat, sort of like a recolored Johto protgonist.
+    * Has an affinity for Team Aqua, to the point that he will "join" them during the story.
+* Logan
+    * Replaces Wally.
+    * Wears shorts, tee shirt, and a baseball cap. Has several bandages and bruises in his trainer sprite.
+    * Smartass, Rough around the edges. He's not quite "edgy", but is a borderline case.
     * Is the actual hero of the usual Emerald storyline, while the player takes a darker approach.
-        * Is a generic hero type, the type that an actual pokemon protagonist would be.
+        * No nonsense. Will lament that the teams and team leaders are idiots who can't see straight.
     * Has an overbearing family, who worries a lot about his wellbeing.
         * Is eager to run away from his family as much as possible.
-    * Is very protective of his Ralts starter (overbearing much?).
-    * ~~Sees the good in everyone (even and especially the protagonist).~~
-    * ~~Isn't afraid of dragging the protagonist along to help out.~~
+        * Actively hates how much his family dotes on him. "I can do this myself!"
+    * Has a hard love for his Shiftry. Either will do anything for the other.
+* The Protagonist's Old Friend, Alex
+    * The opposite gendered protagonist sprite of the protagonist.
+    * Also a former team skull grunt. Left the team before the team was broken up.
+    * We best friends with the player character, but not a romantic interest.
+    * Is featured in many dreams, but never seen in reality during the storyline.
+    * Contemplative. Served previously as the foil to the protagonist's headstrong edgy streak.
 * The Protagonist's Father:
     * Moved to Hoenn for a contracting job. 
     * Thought it would be good for his child to get away from the gang influence.
@@ -72,14 +78,17 @@ The game takes place in an alternate world of Pokemon where Pokemon can and do d
         * He gives the player a phone, with his number in it already.
 * Oldale -> Route 102
 * Petalburgh
-    * Player is stuck in town by Timmy's aunt looking for him.
-    * Player meets Norman, who is not his father.
-        * Timmy comes in asking for a Pokemon.
-        * Player helps Timmy (a shock to all involved) catch his first pokemon.
-        * Timmy registers his number in the player's phone.
-    * Scott comes by and harshly judges the player.
-    * Visiting Timmy's house, the player can learn that Timmy is currently in the center tending to his new pokemon (until the player visits the woods).
-        * Visiting after, they can learn that Timmy has headed out on his pokemon journey, and that his family worries about him.
+    * Player is stuck in town by Logan's aunt looking for him.
+    * Player goes into the gym and witnesses Logan demanding help, and the gym leader (who is not Norman, but some old guy) refusing it.
+        * Logan storms out, proclaiming "If you won't help me, I'll just do it by myself!"
+        * The player can talk with the leader, who says "It's not my job to give away pokemon! Go fend for yourself!"
+    * Player then must go to where Wally would be catching his first pokemon to find Logan on thr ground (sprite upside down).
+        * The player talks to Logan, who mumbles "I... did it... all by myself... I... I caught a.... Seedot..."
+        * It's at that moment that Logan's aunt rushes over to find him and to cart him off to the Pokecenter. "You could have been killed!!"
+        * When the player next tries to go to the gym after this, the gym entrance will be blocked by someone claiming that they're filing a lawsuit immedeately with the gym leader.
+    * Scott comes by and harshly judges the player, and gets a tackle to the nuts for his efforts.
+    * Visiting Logan's house, the player can learn that Logan is currently in the center being tended to (until the player visits the woods).
+        * Visiting after, they can learn that Logan has vanished shortly thereafter.
 * Route 104 -> Peralburgh Woods
     * Player runs into the Devon Corp guy
         * A Team Magma member attacks the guy and in turn the player.
@@ -89,16 +98,13 @@ The game takes place in an alternate world of Pokemon where Pokemon can and do d
     * When the player gets out of the gym, they witness a struggle between Team Magma and Team Aqua over the Devon goods.
         * Team Magma gets away, and Team Aqua runs after them. 
             * The Devon guy is badly hurt in the front yard of the Devon corp.
-            * Timmy is hanging around, worried about the guy.
-        * At the exit to Route 116, Team Aqua is discussing their plans. 
-            * The player can butt in and ask to "join" over being attacked by Team Magma. (And also similarities to Team Skull.)
-            * If so, the Aqua grunts ask you to prove your worth by getting back those goods.
-            * The player can also just get the goods without asking Team Aqua, but will be stopped by Aqua on the way back into town for a similar conversation.
+        * At the exit to Route 116, Team Aqua is discussing their plans (blocking the path). 
+            * The player butts in and asks to "join" over being attacked by Team Magma. (And also similarities to Team Skull.)
+            * Aqua grunts ask you to prove your worth by getting back those goods.
         * Mr. Briney is locked behind this event: Peeko is still kidnapped.
     * Player can battle their rival just outside the center.
     * Devon Corp is skipped, and their offices are locked down after the theft.
         * The Devon Goods have a note attached to the goods (which can be read when the item is used) which says that they are "To be delivered to Captain Stern in Slateport".
-        * If the player teams up with Team Aqua, the Devon Goods are taken by them. If he decides not to, he must fight them. Upon winning, the above note is the only lead.
 * Route 104 -> Mr. Briney's House
     * Mr. Briney offers a ship to Dewford and then Slateport for a small price usually.
         * He gives the trip to you for free for saving his Peeko.
@@ -109,34 +115,28 @@ The game takes place in an alternate world of Pokemon where Pokemon can and do d
 * Slateport
     * Briney drops the player off at a dock just outside town.
     * Team Aqua is outside the museam. 
-        * If you joined in Rustboro, 
-            * Some outside the building will greet you. 
-            * The protagonist will actively say that he's part of Team Aqua and will be let in for free.
-            * A couple of the guys inside will tell you what's going on: They're going to steal documents from Captin Stern.
-            * When you meet with Captain Stern, two grunts will appear and you are given the option to step aside and let them attack Stern. 
-                * "Sure" is first, and you easily step aside. But Timmy arrives to save the Captain from the team. You fight Timmy.
-                * "No" is second, and must be confirmed ("What did you say?!"). Doing so will throw you onto the "didn't join Team Aqua" path. You face off against the grunts.
-        * If fought in Rustboro,
-            * There are fewer grunts here outside.
-            * The protagonist will have to pay to get in. No freebies.
-            * A couple of the guys will try to fight you.
-            * When you meet with Captain Stern, two gruns will appear and you are given the option to step aside and let them attack Stern. 
-                * "No" is first, and you face off against them like normal.
-                * "Sure" is second, and must be confirmed ("What did you say?!"). Doing so will throw you onto the "joined Team Aqua" path. You fight Timmy, who comes to the rescue.
-        * If you're on Team Aqua at the end of this, the boss will appear and congratulate you. If not, he will berate you like normal.
-    * When the player steps out of the museam, Scott scolicits him again, and the player rejects him (no phone number).
+        * Some outside the building will greet you.
+        * The protagonist will actively say that he's part of Team Aqua and will be let in for free.
+        * A couple of the guys inside will tell you what's going on: They're going to steal documents from Captin Stern.
+        * When you meet with Captain Stern, two grunts will appear and flank you for an attack on Stern. 
+            * But Logan arrives to save the Captain from the team. You fight Logan.
+        * The boss will appear and congratulate you, welcoming you to the fold by giving you an Aqua bandana (which the character then wears).
+    * When the player steps out of the museam, Logan appears (instead of Scott) and asks what you're doing with Team Aqua. "I thought you were cool..."
+        * Your dad will leave a note saying he's heard rumors that you've joined another gang, and is not happy with you. He threatens having "a talk with you" about your friend selection, a talk which will never come as he's always at work.
 * Route 110
-    * Meet up with rival, have a battle. The rival is concerned for you, the way you battle and (if on Aqua) rumors about your loyalty to the wrong kind of people.
-* Mauville.
-    * Timmy is arguing with his uncle over coming back home. Has a battle with the player to prove his point.
-        * When Timmy loses, he chastizes the player for making him look bad, and runs off. The uncle chases after him.
+    * Meet up with rival. The rival is concerned for you, the way you battle and rumors about your loyalty to the wrong kind of people. Battle happens. The rival's starter dies in this battle. The rival rushes home and doesn't want to see your face again.
+        * Birch's wife will actively turn you away if you enter the house, and kick you out the door.
+        * Birch is missing from the lab. The lab techs will be curt and passive-agressive with you.
+        * Your dad will leave a note admonishing you and asking you to do better.
+* Mauville
+    * Logan is arguing with his uncle over coming back home. Has a battle with the player to prove his point.
+        * When Logan loses, he chastizes the player for making him look bad, and runs off. The uncle chases after him.
     * Player gets a badge from Wattson
-    * If the player is not Aqua, when the player leaves the gym, Timmy is there to apologize for what he said earlier, before heading into the gym himself.
-    * If the player is Aqua, when the player leaves the gym, it's Scott who's there, scoliciting the player's support again.
+    * If the player is Aqua, when the player leaves the gym, Scott is there, though keeps his distance. He admonishes the player about what he did in Petalburg. It happens again and Scott leaves with his ego and nuts brused again.
 * Route 117 -> Vardanturf Town
     * The daycare is closed down due to investigations into abuse.
         * The yard can be walked into, and there's some hidden items there.
-    * Timmy's uncle and aunt has a house here. They have a son Charlie, who's boyfriend works in the Rustoford Tunnel. 
+    * Logan's uncle and aunt has a house here. They have a son Charlie, who's boyfriend works in the Rustoford Tunnel. 
         * If the player clears the tunnel, Charlie's boyfriend will teach the Strength technique.
 * Route 111/112 South -> Fiery Path
     * A fight between Team Magma and Team Aqua blocks the cable car entrance.
@@ -148,29 +148,53 @@ The game takes place in an alternate world of Pokemon where Pokemon can and do d
     * Lanette's house is someone else's house, someone who makes and sells dolls.
 * Meteor Falls
     * Team Magma grunts here are stealing a meteorite.
-        * If the player is Aqua,
-            * The grunts see you and recognize you as an Aqua ally. The one with the Meteorite flees to Mt. Chimeny while the other wants to hold you off with a battle. Magma battle commences.
-            * After the battle, Team Aqua appears and the Magma grunt scarpers.
-            * The Aqua leader is there and recognizes you and tasks you with heading them off at Mt. Chimney.
-            * Cozmo pleads to you to return the meteor.
-        * If the player is not Aqua,
-            * The grunts see you and recognize you as the one who foiled the Devon Goods plan. The one with the Meteorite flees to Mt. Chimney while the other wants to hold you off with a battle.
-            * Before the battle can commence, Team Aqua appears and the Magma grunt scarpers.
-            * The Aqua leader is there and recognizes you and tells a minion to "deal with him" as they leave. Aqua battle commences.
-            * Cozmo offers you a reward for returning the meteor.
+        * The grunts see you and recognize you as an Aqua ally. The one with the Meteorite flees to Mt. Chimeny while the other wants to hold you off with a battle. Magma battle commences.
+        * After the battle, Team Aqua appears and the Magma grunt scarpers.
+        * The Aqua leader is there and recognizes you and tasks you with heading them off at Mt. Chimney.
+        * Cozmo pleads to you to return the meteor.
 * Mt. Chimney
     * Team Magma and Team Aqua are locked in battle all over the summit.
     * The Magma Lutienent and Leader are here. You fight them both.
-    * After their defeat, Aqua leader approaches and 
-        * (If Aqua) congratulates you on a job well done. 
-        * (If not) begrudginly thanks you.
-    
+    * After their defeat, Aqua leader approaches and congratulates you on a job well done. He awards you a full Aqua outfit and bids you to await further orders.
+* Jagged Pass
+* Lavaridge Town
+    * Player can pick up an egg from a kind old woman
+        * She gives no indication that she'll give it to you if your party is full.
+        * If the player recieves the egg, a small cutscene plays. "It's so tiny... so small..." 
+            * The player is transported to a memory where his friend was given an egg to care for... It's hinted that something goes wrong with it...
+        * This touches off a minor subplot:
+            * If the egg hatches, another cutscene will play afterwards of the friend hatching the egg and being overjoyed by it.
+            * If the egg mon levels up to 20+, a dream will be triggered where the player will remember the hatched pokemon growing, and then dying in battle due to his friend's mistake.
+            * If the egg mon dies, a dream will be triggered where the player will have been responsible for his friend's pokemon, and it getting killed accidentally when he wasn't looking.
+    * Player gets a badge from Flannery.
+
+* Petalburgh again
+    * Upon entering the gym, the gym guy makes a comment about how Norman's new, after the old leader was forced to retire by the league.
+    * Player gets a badge from Norman
 
 
-* Player gets a badge from Flannery
-* Player gets a badge from Norman
 * Player gets a badge from Winona
 * Player gets a badge from Tate & Liz
 * Sees the Rayquaza story wrap up without his involvement.
 * Player gets a badge from Juan
 
+
+# Subplots
+
+## Player's Dreams
+
+Whenever the protagonist sleeps, he'll have the chance of having a dream. Usually these are related to previous exploits of the player, or previous "timelines" (see the issue on Dreams Remembered), but sometimes these dreams are forced to be story-related. These usually outline a change of heart that the player character goes through on his journey. 
+
+These scenes are usually done on a separate map. The dreams sequences will often have the player able to say something (a multiple choice dialog), but getting no different response from the choice.
+
+* After Rustoboro Gym Badge: Joining Team Skull
+    * A dream remembered, where the player officially becomes a member of Team Skull. He lays eyes on Alex for the first time... ["Hey"/"..."]
+* After Slateport's Museam: Po Town
+    * Hanging out with Team Skull members, including Alex. Alex is cool.
+* After the Rival Battle: Kicked Out
+    * A dialog only scene, where Nanu yells at you that nearly killing the opponent pokemon disqualifies you from the challenge. There's lots of backtalk that the player can choose from for this...
+
+* After killing your starter:
+    * 
+* After killing your egg pokemon:
+    * Alex shouts at you: "What do you mean you "LOST" him?! How could you lose him?! I trusted you, [Player]!! [Player]--! [Player]----!"
