@@ -15,6 +15,7 @@ The game takes place in an alternate world of Pokemon where Pokemon can and do d
 
 * The Protagonist:
     * Formerly lived in Alola; formerly of Team Skull.
+        * Was forced to leave the time due to his father forcing a move.
     * Still wears team skull attire, though not the face mask.
     * Their parents divorced shortly before they started their Island Challenge.
     * Was kicked out of the Island Challenge for being "too cruel" to their Pokemon. 
@@ -33,12 +34,25 @@ The game takes place in an alternate world of Pokemon where Pokemon can and do d
         * Is eager to run away from his family as much as possible.
         * Actively hates how much his family dotes on him. "I can do this myself!"
     * Has a hard love for his Shiftry. Either will do anything for the other.
-* The Protagonist's Old Friend, Alex
+* Alex
+    * The Protagonist's old friend from Alola.
     * The opposite gendered protagonist sprite of the protagonist.
     * Also a former team skull grunt. Left the team before the team was broken up.
     * We best friends with the player character, but not a romantic interest.
     * Is featured in many dreams, but never seen in reality during the storyline.
     * Contemplative. Served previously as the foil to the protagonist's headstrong edgy streak.
+* Bailey
+    * A male member of Team Aqua.
+    * Introduces himself during one of the team's exploits. Mainly there to have a "friend" in Aqua.
+    * Is in Aqua because his friends joined.
+    * Gets cold feet at the point when the sub gets stolen. "I didn't sign up for this..."
+    * The relationship is "dynamic". If you talk to Bailey enough times when it's available, he'll eventually come congratulate you for getting to the E4 and will be rooting for you in the lobby.
+* Jessica
+    * A female member of Team Aqua.
+    * Introduces herself during one of the team's exploits. Mainly there to have a couple "friends" in Aqua.
+    * Is very much in love with water-based wildlife.
+    * Is disallusioned after the undersea cave. "The poor Pokemon of the sea!"
+    * As with Bailey, the relationship is "dynamic".
 * The Protagonist's Father:
     * Moved to Hoenn for a contracting job. 
     * Thought it would be good for his child to get away from the gang influence.
@@ -99,6 +113,7 @@ The game takes place in an alternate world of Pokemon where Pokemon can and do d
         * Team Magma gets away, and Team Aqua runs after them. 
             * The Devon guy is badly hurt in the front yard of the Devon corp.
         * At the exit to Route 116, Team Aqua is discussing their plans (blocking the path). 
+            * The name "Bailey" is mentioned in this discussion.
             * The player butts in and asks to "join" over being attacked by Team Magma. (And also similarities to Team Skull.)
             * Aqua grunts ask you to prove your worth by getting back those goods.
         * Mr. Briney is locked behind this event: Peeko is still kidnapped.
@@ -116,6 +131,7 @@ The game takes place in an alternate world of Pokemon where Pokemon can and do d
     * Briney drops the player off at a dock just outside town.
     * Team Aqua is outside the museam. 
         * Some outside the building will greet you.
+            * One of the grunts outside/inside will recognize you from before and introduce himself as Bailey. Another as Jessica.
         * The protagonist will actively say that he's part of Team Aqua and will be let in for free.
         * A couple of the guys inside will tell you what's going on: They're going to steal documents from Captin Stern.
         * When you meet with Captain Stern, two grunts will appear and flank you for an attack on Stern. 
@@ -132,7 +148,7 @@ The game takes place in an alternate world of Pokemon where Pokemon can and do d
     * Logan is arguing with his uncle over coming back home. Has a battle with the player to prove his point.
         * When Logan loses, he chastizes the player for making him look bad, and runs off. The uncle chases after him.
     * Player gets a badge from Wattson
-    * If the player is Aqua, when the player leaves the gym, Scott is there, though keeps his distance. He admonishes the player about what he did in Petalburg. It happens again and Scott leaves with his ego and nuts brused again.
+    * When the player leaves the gym, Scott is there, though keeps his distance. He admonishes the player about what he did in Petalburg. It happens again and Scott leaves with his ego and nuts brused again.
 * Route 117 -> Vardanturf Town
     * The daycare is closed down due to investigations into abuse.
         * The yard can be walked into, and there's some hidden items there.
@@ -150,12 +166,15 @@ The game takes place in an alternate world of Pokemon where Pokemon can and do d
     * Team Magma grunts here are stealing a meteorite.
         * The grunts see you and recognize you as an Aqua ally. The one with the Meteorite flees to Mt. Chimeny while the other wants to hold you off with a battle. Magma battle commences.
         * After the battle, Team Aqua appears and the Magma grunt scarpers.
-        * The Aqua leader is there and recognizes you and tasks you with heading them off at Mt. Chimney.
+        * The Aqua leader is there and recognizes you and tasks you and Jessica (one of the grunts) with heading them off at Mt. Chimney.
+            * Jessica tells you she'll meet you there.
         * Cozmo pleads to you to return the meteor.
 * Mt. Chimney
     * Team Magma and Team Aqua are locked in battle all over the summit.
+        * Bailey is here in the battle. Jessica tells you to try to get to the Magma leader.
     * The Magma Lutienent and Leader are here. You fight them both.
     * After their defeat, Aqua leader approaches and congratulates you on a job well done. He awards you a full Aqua outfit and bids you to await further orders.
+        * Bailey is nearby, sticking around afterwards, and welcomes you to the team if you talk to him.
 * Jagged Pass
 * Lavaridge Town
     * Player can pick up an egg from a kind old woman
@@ -167,19 +186,69 @@ The game takes place in an alternate world of Pokemon where Pokemon can and do d
             * If the egg mon levels up to 20+, a dream will be triggered where the player will remember the hatched pokemon growing, and then dying in battle due to his friend's mistake.
             * If the egg mon dies, a dream will be triggered where the player will have been responsible for his friend's pokemon, and it getting killed accidentally when he wasn't looking.
     * Player gets a badge from Flannery.
-
 * Petalburgh again
     * Upon entering the gym, the gym guy makes a comment about how Norman's new, after the old leader was forced to retire by the league.
     * Player gets a badge from Norman
 
+* Route 118
+    * (No Steven Meeting)
+* Route 119
+    * Rest house (heals and saves)
+    * Weather Institute
+        * Bailey helps block the path forward and tells you that Team Magma is inside the institute and that they could use your help.
+        * The Weather Institute is under attack by Team Magma, and also under attack by Team Aqua, for the same goals.
+        * You fight a bunch of Team Magma grunts here, instead of Team Aqua grunts.
+        * The rest corner has a broken/gutted PC, and an Aqua Grunt there. "I'm resting here. Don't tell the boss."
+        * Both Aqua Admin Shelly and Magma Admin Courtney are here, fighting with each other. 
+            * Shelly loses and all seems lost, when she spots the protagonist and tells him to attack.
+            * Vs Magma Admin Courtney
+            * Once the player wins, the Magma Admin has to skedadle, and the Aqua Admin claims victory and some pokemon.
+            * If the player has a slot open, she will give the player a Castform. If there's no slot, it's not even brought up.
+        * On the way out the door, Bailey will stop you and give you props on the battle, and give you the Fly technique.
+            * He also mentions the Aqua base in Lilycove and how you should totally swing by.
+    * The rival battle is replaced with a Logan battle.
+        * If possible, show that Logan has six Pokemon, but after 3 faint, the player wins.
+    * Remove Scott
+* Fortree City
+    * Remove the Kekleon blockages and Steven. Logan might mention later that he dealt with Kekleons blocking the way.
+    * Player gets a badge from Winona.
+* Route 120 -> Route 121
+    * Team Magma takes off to Mt Pyre.
+* Route 122 -> Mt. Pyre
+    * Team Magma is at the top. 
+        * Once the protagonist battles through the 4 members, Team Aqua members rush forward and fight off a couple extras, and Archie appears to confront Maxie, who has already taken out the old couple at the summit. They banter a bit before Maxie takes off with the Blue Orb and Archie with the Red Orb. 
+        * Archie tells his men "back to Lilycove to regroup!" before they all leave. 
+* Lilycove
+* Team Aqua Hideout
+    * Changes:
+        * All the trainers are changed: Most trainers here will say that they want to scrap fight to help train their team. Others are turned into just talking NPCs.
+        * Bailey and Jessica are here normally. Jessica may depart for the undersea cave, but Bailey will stick around until he deserts.
+        * There's a place for a secret base (or four) added in here and/or just outside. It's a cave base.
+        * The hideout is structured less like a dungeon and more something navigable.
+    * When the player comes here, they can find Bailey early on. He'll give the protagonist the Magma Emblem and tell him to go clear out their base.
+* Magma Base
+    * Change any dialog that mentions the protagonist to mention Team Aqua.
+    * 
+    
 
-* Player gets a badge from Winona
+
+
 * Player gets a badge from Tate & Liz
 * Sees the Rayquaza story wrap up without his involvement.
 * Player gets a badge from Juan
 
 
 # Subplots
+
+## Player's Outfit
+
+The protagonist has a few outfits that are displayed in battle, in the battle back sprite, and in the overworld. These outfits are not chosen by the player, but change with the story.
+
+* When the game starts, the protagonist is in their old half-worn Team Skull outfit.
+    * The bandana is around their neck, the hat remains.
+* When the player fends off Logan in the navel museam, the player is given a Team Aqua bandanna, which replaces the Team Skull cap.
+* When the player helps on Mt. Chimney, the player is given an Aqua shirt and stockings. 
+
 
 ## Player's Dreams
 
