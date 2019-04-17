@@ -67,7 +67,22 @@ The game takes place in an alternate world of Pokemon where Pokemon can and do d
     * Get their starter Pokemon killed in a fight against the Protagonist, and is deeply upset at the Protagonist about it.
 
 
-# Story Overview
+# Story Overview (High Level)
+
+* The player-named protagonist is a delinquent teenager with divorced parents.
+    * Their father moved them to Hoenn to get them out of the Team Skull sphere of influence.
+    * However, the workaholic father doesn't change, and the protagonist takes up a pokemon journey, trying to prove themselves where they couldn't back in Alola.
+    * The protagonist wants for compainionship, and often dreams of their life back in Alola early on in the adventure.
+* The protagonist falls back in with a new gang in Hoenn, Team Aqua, and blindly follows along with their plans because they want to belong.
+    * They see some of their old gang, Team Skull, in Team Aqua's camradarie, but learns eventually that they're nothing alike.
+    * The protagonist has people he interacts with in Team Aqua, and possibly becomes "friends" with a couple of them.
+* A hot-headed rival, Logan, steps into the shoes of the hero, while our protagonist helps fill the role of the villian.
+* The protagonist hurts those around them, though whether it's intentional or not is up to the viewer.
+    * The usual rival of the game is taken out quickly when the protagonist kills their beloved starter pokemon in battle.
+* It takes the entire journey, but the protagonist eventually learns that perhaps the method they were using to win wasn't winning them anything in the long run.
+    * The death mechanic that characterizes the game is removed at the end for the final battles, signifying how the protagonist has grown.
+
+# Story Overview (Mid Level)
 
 (Note: for the purposes of this overview, I will refer to the player character as male. But the player character can be either male or female.)
 
@@ -79,6 +94,7 @@ The game takes place in an alternate world of Pokemon where Pokemon can and do d
     * Player meets Birch's wife and child.
     * He then saves the professor out on the route, choosing a pokemon when doing so.
     * The player is given the pokemon, and the first save happens.
+        * The ability to sleep in bed is unlocked here.
 * Oldale Town -> Route 103
     * Route 102 is blocked by an accident involving a trainer, police block the way.
     * Meet with the rival, battle
@@ -215,27 +231,108 @@ The game takes place in an alternate world of Pokemon where Pokemon can and do d
 * Route 120 -> Route 121
     * Team Magma takes off to Mt Pyre.
 * Route 122 -> Mt. Pyre
+    * The rival and Birch are here, at the grave of the rival's starter.
+        * If you approach them, the rival angrily brushes past without a word.
+            * Birch will say "[Rival] isn't doing too well... I know it was an accident. Try and be more careful..." before leaving as well.
     * Team Magma is at the top. 
         * Once the protagonist battles through the 4 members, Team Aqua members rush forward and fight off a couple extras, and Archie appears to confront Maxie, who has already taken out the old couple at the summit. They banter a bit before Maxie takes off with the Blue Orb and Archie with the Red Orb. 
         * Archie tells his men "back to Lilycove to regroup!" before they all leave. 
 * Lilycove
+    * Logan will be here in place of the rival. Logan will have 6 pokemon and use only 4.
+        * "I concede..." "You know it's possible to forfeit a battle, right?"
 * Team Aqua Hideout
     * Changes:
         * All the trainers are changed: Most trainers here will say that they want to scrap fight to help train their team. Others are turned into just talking NPCs.
         * Bailey and Jessica are here normally. Jessica may depart for the undersea cave, but Bailey will stick around until he deserts.
         * There's a place for a secret base (or four) added in here and/or just outside. It's a cave base.
         * The hideout is structured less like a dungeon and more something navigable.
+            * Add a bridge, if possible, going over the entrance water.
+            * Label teleporters.
     * When the player comes here, they can find Bailey early on. He'll give the protagonist the Magma Emblem and tell him to go clear out their base.
+    * The submarine will arrive if the player finds the spot where it usually launches from. When it does, Archie and Shelly will jump out and order that people prepare the sub with the devon goods.
 * Magma Base
     * Change any dialog that mentions the protagonist to mention Team Aqua.
-    * 
-    
+    * Once the protagonist gets down to the level of the Magma Admin, you see Logan there, trying to get past him. 
+        * He wrangles you to fight the admin for him so he can go after Maxie.
+        * You fight the admin.
+        * After the fight, the ground shakes and the cutscene music plays. The admin will cheer and say that the ancient Pokemon has been awakened now.
+        * When you arrive, however, the Pokemon is gone. Maxie tries to excape and runs into you. He fights you, blaming Aqua and "that pesky kid" for somehow ruining his plans.
+* Lilycove again
+    * The player can visit the Aqua base again.
+        * There's considerably fewer trainers around. They will say some kid came through here and wreaked them all.
+        * The submarine is gone.
+        * There are different aqua members who want to scrap fight.
+        * Jessica has gone out to the undersea base.
+        * When the protagonist talks to Bailey, he expresses shock at Magma not being able to control their legendary pokemon, and starts expressing second thoughts.
+* Route 124 -> Mossdeep City
+    * Steven's house is there, but he is not home, nor is he at the Space Center.
+    * Bailey is inside the Space Center. 
+        * If the protagonist speaks to him, he mentions how team Magma were here, trying to steal rocket fuel to explode the volcano.
+        * "I've been thinking... is Team Aqua as insane as Team Magma...? I mean, Magma wants to expand the land by exploding the volcano... and Aqua wants to expand the seas..."
+    * Player gets a badge from Tate & Liz
+        * When the player steps out of the gym, they and the surrounding people are shocked to find the rain and drought cycle has started. 
+            * Bailey appears and rushes up to the player.
+            * He exclaims that Archie is reporting that they couldn't control their ancient pokemon and it escaped!
+            * He drags the protagonist along to the shoreline as fast as possible. He says he can see the storm brewing over Sootopolis.
+            * Jessica appears, and exclaims that they couldn't control the beast, and it escaped to fight Team Magma's beast.
+            * Logan surfs up now, and hops off his pokemon. He shouts at the combined Aqua members. "What is your problem?! Didn't you people know that it's probably not a good idea to wake ancient pokemon! You numbskulls!! Half my team died trying to fix your mess!!"
+            * Logan than rushes off to the center.
+            * Bailey and Jessica turn to look at each other. Bailey spins around and removes his Aqua Bandanna. "Well... if the world's gonna end, I don't want to be sober when it does. I hope the Center has a good selection..." 
+            * Jessica: "I'm coming too." She also loses her bandanna. Both bandannas go into a pile at the Player's feet, and the to walk off to the Center as well. They will be found upstairs hereafter, slightly enebriated.
+            * The player turns to look at the pile, and adds his bandanna to it as well. The player now has only Aqua clothes on, but no bandanna. When he sleeps next, he'll lose the rest of the outfit and be dressed in his final garb.
+        * The player now must go to the Center, where Logan is there. 
+            * Logan will be dismissive of the protagonist, but will notice he lost his Bandanna. He says perhaps there's a way to reform the teams into something worthwhile, and gives you the Dive technique.
+* Route 125 -> Route 126
+* Sootopolis
+    * The two ancient pokemon are fighting endlessly.
+        * If the player interacts with either beast, a battle will start with the beast, which will be level 95. 
+            * This is a "supposed to lose" fight.
+            * All Pokeballs thrown will be "blown away in the storm" and lost. 
+            * If the player does manage to defeat the beast somehow, he will immedeately be attacked by the other beast.
+            * If the player manages to defeat both beasts somehow, the storms will calm and the player will be hailed as a hero during the cutscenes that follow. Skip to [later].
+    * The power is out in the center (if possible) and the normally happy music is not present.
+        * In the Center, there's an old man telling a tale. "Ancient tales tell of a third beast, who could control the other two ancient beasts."
+            * "There's two super powerful monsters outside, ranging about causing a meteorlogical ruckus, and you're solution is to wake up a *third* one?! Are you mental?!?!"
+* Rotue 129 -> Rotue 130 -> Route 131
+* Sky Pillar
+    * No one is there to greet you when you arrive, but the weather worsens.
+    * You must use the Rock Smash technique to break down the door to get inside.
+    * Once at the top, the storm continues to rage up here. Rayquaza is in a palette that matches the stones around him.
+    * The player interacts with Rayquaza: "You place a hand on the stone dragon. It seems like a statue..."
+        * Logan then appears. He exclaims that he has the two orbs needed to wake it. He then ropes you in to helping him complete with moving you bodily around "Stand..." moves you to the left "...here. Hold this." "Don't look at me, look at the dragon!" "Oh dragon! Awaken and help us!" "Maybe we're in the wrong places. Switch me spots." "Com'on! Move it!" "Oh great dragon! Awaken! Please?" "Why isn't this working?!" Protagonist calls fouth a pokemon. "[Mon] tackles the stone dragon!" "What gives?! What was that f---?!" The dragon then shakes and the two orbs shine. The dragon turns green and wakes up, roars, and flies off. "Logan: It's heading towards Sootopolis! Quick! We gotta catch up with it!"
+            * If the player has no flying pokemon, Logan will rush over and a bird will swoop in and grab them both off to Sootopolis.
+            * If the player has a flying pokemon, Logan vanishes in a bird swoop, and the player will call out their pokemon to do the same.
+* Sootopolis again
+    * Rayquaza appears, shouts at everyone to shut up, and everything returns to normal.
+        * Sky Pillar has massive rocks blocking the way into the tower now.
+        * The region is saved.
+        * 
+    * Logan is hailed as a hero. He tries and fails to credit you with some of the work. 
+    * Archie recognizes you, and can't quite find words. (Thanks for fixing things? I'm sorry for dragging you into this? Well you tried? Maybe you shouldn't blindly follow people? I'm a shitty person?) He announces he is disbanding Team Aqua. 
+    * Player gets a badge from Juan.
+        * A woman in town will now teach you the Waterfall technique.
+* Evergrande Steppe
+* Victory Road
+    * All of the trainers here have 6 pokemon present, even if they fight with fewer.
+    * Final fight against Logan
+        * He uses all 6 of his pokemon in the fight.
+        * His starter is last. When the player is about to kill his starter, Logan steps out between and forfiets. 
+* Evergrande City
+    * The "City" is expanded a bit. 
+        * There's a harbor with boats to take you back to the main land. 
+        * There's other buildings in the city, likely borrowed from the Battle Frontier. 
+        * There's lots of people here, also likely borrowed from the Battle Frontier.
+        * The Pokemon Center is the largest on the outside of any of the cities.
+            * There's a door leading northward that leads outside, directly to the Elite Four Conference.
+        * The Elite Four Conference is the main building.
+            * There are bleachers and people inside the E4 rooms.
+    * The Elite Four Conference is not ready yet. The guardsmen implore you to get some rest for the big day.
+    * Dream cutscene
+        * This dream cutscene is forced.
+* Elite Four Conference
+    * Death mechanics are turned off in here.
 
 
-
-* Player gets a badge from Tate & Liz
-* Sees the Rayquaza story wrap up without his involvement.
-* Player gets a badge from Juan
 
 
 # Subplots
