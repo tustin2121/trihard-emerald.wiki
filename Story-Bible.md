@@ -331,7 +331,61 @@ The game takes place in an alternate world of Pokemon where Pokemon can and do d
         * This dream cutscene is forced.
 * Elite Four Conference
     * Death mechanics are turned off in here.
-
+    * When the player starts the E4 conference, it is made clear that he is one of about 30 people competing today.
+        * The player is dumped into "the waiting room" before the fights begin and after each fight. 
+            * There's a bunch of chairs here, with a lot of other trainers here, all concentrating on their own things and paying you no mind.
+                * No trainers will fight you. Some don't even respond to you. Those that do are off in their own little worlds, or pacing back and forth.
+                * "When will it be my turn?" "If he hits with Blizzard, I can counter with... no, that's not it!" "This trainer is tapping her foot rapdily."
+            * The number of trainers each time gets less and less, until the waiting room before the Champion's room, when you are the only one remaining.
+            * Logan is among the trainers here, until he is defeated by the last E4 representitive.
+                * Pre-Sidney: "{PLAYER}! You made it to the conference. After what you did to my team I'm... surprised they didn't disqualify you, haha...\pWoah, dude, what's with the look?! S-Sorry, I didn't mean anything!" "Um... G-Good luck..."
+                * Pre-Phoebe: "{PLAYER}! Still in it, I see. These battles are tougher than I thought!\pHa.. haha..." "Good luck, dude..."
+                * Pre-Glacia: "{PLAYER}!? I'm... I'm surprised you made it this far... That was a tough battle back there... I... I barely made it through myself..."
+                * Pre-Drake: "Go away, {PLAYER}! I'm too nervous to talk right now. I don't need you making me more nervous!" "Shoo!"
+                * (There's no one in the Pre-Champion room, not even Logan.)
+            * The player is dumped at the south end of the waiting room and must only travel to the north end of the room to continue (no actual waiting required). 
+                * The pathway is clear of obsticles to simply push forward to the next fight.
+                * The exception to this is Logan in the very first room. Logan is positioned to casually intercept the player before any fights begin. 
+                    * In subsequent rooms, he gets more and more to the edges of the room, as he loses confidence.
+            * There is no way to rest or save in these rooms, but the player is always allowed the items they brought with them.
+            * Each waiting room is a different map, just like each hallway in vanilla is a different map.
+        * The player is first to fight the first E4 member. If he wins, the E4 member says thier piece and he is escorted to the next room to "wait".
+    * Each E4 room is adjusted to add bleachers on either side, which is visible if the player moves to the sides. Otherwise they generally stay the same.
+        * Each room also comes outfitted with triggers which will start the battle as soon as the player gets close enough.
+    * The Champion's room is different. It's auto-walk like in vanilla.
+        * (If possible) The room is also seemingly high above the stadium, with lots of rabble below. There's a parallex background below everything, which is flickering with camera flashes.
+            * The stairs to the champion's plinth is also extended to allow the parallex more room to show its effect.
+        * The scene after beating the champion is modified to remove Birch and the rival character, but to add Dad, who's there to hug the player character as they head to the Hall of Fame.
+        * If possible, the Champion's plinth should be loud with audience background noise. (pulled from the contest game, likely)
+    * The Hall of Fame is basically the same. It's quiet in contrast to the plinth.
+        
+* Credits
+    * The first screen of credits is of the player biking away. 
+        * The ocean is in the background as vanilla.
+        * An image of the Pokemon League Conference slides off the screen in the background.
+    * Pokemon interlude - over a grass patch
+    * The second screen has the player on the back of a boat as it sails away.
+        * The player is facing the opposite direction, the boat travelling left.
+        * The boat fades to navy blue below, which the credits fade to to disappear like they would over the grass normally.
+        * The player is looking at something in his hand.
+        * Before the final credit, the player throws the thing out to sea, and the boat drifts off screen. There's a glimmer as the thing flies.
+    * Pokemon interlude - over the depths of the ocean.
+        * Instead of a random patch of tall grass, this is blue and underwater. Possibly use the bubbles effect from underwater.
+        * Pokemon images come out of a bright spot under water.
+        * Before the last credit, the player's team skull amulet floats down and lands near the bright spot.
+    * The third screen has the player on their bike again, biking past a sunset ocean.
+        * During the middle credit, the player pauses pedaling and looks out over the ocean for a moment.
+    * Pokemon interlude - over a grass patch
+    * The fourth screen has the player on their bike again, biking past a sunset forest.
+        * The player is off to the right, simply drifting, high on the screen, eyes possibly closed.
+        * After the first credit, ghostly images of the player character and Alex (the opposite player character) race in from the right.
+        * They're both petaling fast, racing each other, moving around each other, and then race off the left, vanishing as they do before the hit the left edge of the screen.
+    * Pokemon interlude - over a grass patch
+    * The fifth screen is stopped, with no movement. 
+        * The player's bike is sitting against a phone booth along a road in the night town.
+        * You can see a silluhette of the player character inside the phone booth, moving about, on the phone.
+    * Pokemon interlude - over a grass patch
+    * The final screen has the player on their bike again, biking past the night town.
 
 
 
