@@ -1,6 +1,6 @@
 [Subject to change]
 
-The game takes place in an alternate world of Pokemon where Pokemon can and do die often in battle. The blissful nature of the game is going to contrast mightily with that attitude, and so the game's story should be changed to match the slightly darker tone. The idea is not to make the world "edgy" or "life is pain". Rather the goal is to acknowledge that this exists and does happen, in a ideally respectful manner.
+The game takes place in an alternate world of Pokemon where Pokemon can and do die often in battle. The blissful nature of the game is going to contrast mightily with that attitude, and so the game's story should be changed to match the slightly darker tone. The idea is not to make the world "edgy" or "life is pain". Rather the goal is to acknowledge that this exists and does happen (in a ideally respectful manner), and move on quickly. 
 
 # Story bible:
 * Writing:
@@ -8,8 +8,14 @@ The game takes place in an alternate world of Pokemon where Pokemon can and do d
     * _Never_ use Twitch Emotes or emoticons. The only emote in the game is in the title.
     * The goal is to acknowledge the darkness, have an undercurrent of it, not wallow in it.
     * The player character should _never_ speak in dialog boxes. That's tacky.
-        * The response of the player character should be implied through others' reaction to them.
+        * The response of the player character should be implied through others' reaction to them, and/or the movement of the player sprite in full-on cutscenes.
         * The exception is choice boxes, where things like "Yes/No" can be changed to things like "Meh" or "Huh?" or "...". These should be curt, one word, and non-intrusive.
+* Pokemon
+    * Pokemon are equivalent to animals. Wild Pokemon can be dangerous. 
+    * Common Pokemon are not intelligent enough to speak, or have any semblance of speech. Any actions on their part are instinct or via trainer command.
+    * Legendary Pokemon are akin to Gods. They are powerful and work in ways beyond humans' understanding. And they're not to be messed with or easily caught. 
+        * In fact, it's best if we don't allow the player to catch any of the legendary pokemon because that just means they'll be tempted to kill off parts of their own team to have room for them.
+    * Where possible, gift Pokemon should not be presented as an option unless the player has room in their party for them. This reduces temptation to kill.
 
 # Characters
 
