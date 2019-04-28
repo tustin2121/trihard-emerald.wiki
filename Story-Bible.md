@@ -1,6 +1,6 @@
 [Subject to change]
 
-The game takes place in an alternate world of Pokemon where Pokemon can and do die often in battle. The blissful nature of the game is going to contrast mightily with that attitude, and so the game's story should be changed to match the slightly darker tone. The idea is not to make the world "edgy" or "life is pain". Rather the goal is to acknowledge that this exists and does happen (in a ideally respectful manner), and move on quickly. 
+The game takes place in an alternate world of Pokemon where Pokemon can and do die often in battle. The blissful nature of the game is going to contrast mightily with that attitude, and so the game's story should be changed to match the slightly darker tone. The idea is not to make the world "edgy" or "life is pain", but "earnest". Rather the goal is to acknowledge that this exists and does happen (in a ideally respectful manner), and move on quickly. 
 
 # Story bible:
 * Writing:
