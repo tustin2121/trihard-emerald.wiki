@@ -291,14 +291,13 @@ The game takes place in an alternate world of Pokemon where Pokemon can and do d
 * Route 125 -> Route 126
 * Sootopolis
     * The two ancient pokemon are fighting endlessly.
-        * If the player interacts with either beast, a battle will start with the beast, which will be level 95. 
+        * If the player gets in between the two, a double battle will start with the two of them, which will be level 120. 
             * This is a "supposed to lose" fight.
             * All Pokeballs thrown will be "blown away in the storm" and lost. 
-            * If the player does manage to defeat the beast somehow, he will immedeately be attacked by the other beast.
-            * If the player manages to defeat both beasts somehow, the storms will calm and the player will be hailed as a hero during the cutscenes that follow. Skip to [later].
+            * If the player manages to defeat both beasts somehow, the storms will calm and the player will be hailed as a hero during the cutscenes that follow, and they won't have to find Rayquaza. Skip to [later].
     * The power is out in the center (if possible) and the normally happy music is not present.
         * In the Center, there's an old man telling a tale. "Ancient tales tell of a third beast, who could control the other two ancient beasts."
-            * "There's two super powerful monsters outside, ranging about causing a meteorlogical ruckus, and you're solution is to wake up a *third* one?! Are you mental?!?!"
+            * "There's two super powerful monsters outside, ranging about causing a meteorological ruckus, and you're solution is to wake up a *third* one?! Are you mental?!?!"
 * Rotue 129 -> Rotue 130 -> Route 131
 * Sky Pillar
     * No one is there to greet you when you arrive, but the weather worsens.
