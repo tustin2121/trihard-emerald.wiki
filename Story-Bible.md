@@ -30,16 +30,24 @@ The game takes place in an alternate world of Pokemon where Pokemon can and do d
         * Is not above helping out peers in trouble, or for doing good for a reward.
         * Will mellow over the course of the journey.
     * Has an affinity for Team Aqua, to the point that he will "join" them during the story.
-* Logan
-    * Replaces Wally.
-    * Wears shorts, tee shirt, and a baseball cap. Has several bandages and bruises in his trainer sprite.
-    * Smartass, Rough around the edges. He's not quite "edgy", but is a borderline case.
-    * Is the actual hero of the usual Emerald storyline, while the player takes a darker approach.
-        * No nonsense. Will lament that the teams and team leaders are idiots who can't see straight.
-    * Has an overbearing family, who worries a lot about his wellbeing.
-        * Is eager to run away from his family as much as possible.
-        * Actively hates how much his family dotes on him. "I can do this myself!"
-    * Has a hard love for his Shiftry. Either will do anything for the other.
+* The Protagonist's Father:
+    * Moved to Hoenn for a contracting job. 
+    * Thought it would be good for his child to get away from the gang influence.
+* The Protagonist's Mother:
+    * Lives in Alola still.
+    * Sends presents to make up for her absense.
+
+* Birch
+    * Same demeanor as before, but is not friends with the protagonist's parents beforehand like in Emerald.
+* Birch's Kid: Brendan/May
+    * Happy-Go-Lucky like in Emerald, at the start at least.
+    * Is taken aback by the protagonist's demenor, but tries to make the best of it.
+    * Get their starter Pokemon killed in a fight against the Protagonist, and is deeply upset at the Protagonist about it.
+* Birch's Wife
+    * Equal partners with her husband, thematically.
+* Birch's youngest son: Charlie
+    * Happy-go-lucky and naive.
+
 * Alex
     * The Protagonist's old friend from Alola.
     * The opposite gendered protagonist sprite of the protagonist.
@@ -59,18 +67,33 @@ The game takes place in an alternate world of Pokemon where Pokemon can and do d
     * Is very much in love with water-based wildlife.
     * Is disallusioned after the undersea cave. "The poor Pokemon of the sea!"
     * As with Bailey, the relationship is "dynamic".
-* The Protagonist's Father:
-    * Moved to Hoenn for a contracting job. 
-    * Thought it would be good for his child to get away from the gang influence.
-* The Protagonist's Mother:
-    * Lives in Alola still.
-    * Sends presents to make up for her absense.
-* Birch:
-    * Same demeanor as before, but is not friends with the protagonist's parents beforehand like in Emerald.
-* Birch's Kid:
-    * Happy-Go-Lucky like in Emerald, at the start at least.
-    * Is taken aback by the protagonist's demenor, but tries to make the best of it.
-    * Get their starter Pokemon killed in a fight against the Protagonist, and is deeply upset at the Protagonist about it.
+
+* Logan
+    * Replaces Wally.
+    * ~~Wears shorts, tee shirt, and a baseball cap. Has several bandages and bruises in his trainer sprite.~~
+    * Smartass, Rough around the edges. He's not quite "edgy", but is a borderline case.
+    * Is the actual hero of the usual Emerald storyline, while the player takes a darker approach.
+        * No nonsense. Will lament that the teams and team leaders are idiots who can't see straight.
+    * Has an overbearing family, who worries a lot about his wellbeing.
+        * Is eager to run away from his family as much as possible.
+        * Actively hates how much his family dotes on him. "I can do this myself!"
+    * Has a deep love for his ~~Shiftry~~ Ralts. Either will do anything for the other.
+* Logan's Mother: Gretchen
+    * Lives in Petalburg.
+    * Coddles Logan, like he's a baby who must be protected at all times.
+* Logan's Father
+    * Lives in Petalburg.
+    * Would sue the world on Logan's behalf if he had enough time and money.
+* Logan's Aunt
+    * Lives in Vanderturf
+    * Understands that Logan needs to break away from his family, and is happy when he does so.
+* Logan's Uncle
+    * Lives in Vanderturf.
+    * Older brother to Logan's Father
+    * Agrees with his wife, but doesn't have the spine to stand up to his younger brother.
+* Logan's Cousin: Carver
+    * Lives in Vanderturf.
+    * Has a boyfriend from Rustboro who helped carve the Rusturf Tunnel.
 
 
 # Story Overview (High Level)
@@ -143,6 +166,12 @@ The game takes place in an alternate world of Pokemon where Pokemon can and do d
     * Devon Corp is skipped, and their offices are locked down after the theft.
         * The Devon Goods have a note attached to the goods (which can be read when the item is used) which says that they are "To be delivered to Captain Stern in Slateport".
 * Route 104 -> Mr. Briney's House
+    * Upon walking out of Petalburg Woods
+        * Logan is there, just about to enter the woods, and spots the Player.
+        * Logan finally introduces himself, and thanks the player for saving him back in Petalburg.
+        * Some of Logan's defiant personality comes through in this exchange, but Logan currently sees the player as a hero.
+        * He says he's off to defeat the first gym, and to not tell his parents where he went.
+            * The player can totally tell his parents where he went, and this changes some dialog later.
     * Mr. Briney offers a ship to Dewford and then Slateport for a small price usually.
         * He gives the trip to you for free for saving his Peeko.
 * Dewford Town
