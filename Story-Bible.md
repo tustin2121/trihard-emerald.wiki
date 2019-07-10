@@ -21,7 +21,7 @@ The game takes place in an alternate world of Pokemon where Pokemon can and do d
 
 * The Protagonist:
     * Formerly lived in Alola; formerly of Team Skull.
-        * Was forced to leave the time due to his father forcing a move.
+        * Was forced to leave due to his father forcing a move.
     * Still wears team skull attire, though not the face mask.
     * Their parents divorced shortly before they started their Island Challenge.
     * Was kicked out of the Island Challenge for being "too cruel" to their Pokemon. 
@@ -33,6 +33,8 @@ The game takes place in an alternate world of Pokemon where Pokemon can and do d
 * The Protagonist's Father:
     * Moved to Hoenn for a contracting job. 
     * Thought it would be good for his child to get away from the gang influence.
+    * Never at home, despite a clear desire to be.
+    * Is often ignorant of the Player's exploits unless they're explicitly pointed out to him.
 * The Protagonist's Mother:
     * Lives in Alola still.
     * Sends presents to make up for her absense.
@@ -137,17 +139,17 @@ The game takes place in an alternate world of Pokemon where Pokemon can and do d
         * He gives the player a phone, with his number in it already.
 * Oldale -> Route 102
 * Petalburgh
-    * Player is stuck in town by Logan's aunt looking for him.
+    * Player is stuck in town by Logan's mom looking for him.
     * Player goes into the gym and witnesses Logan demanding help, and the gym leader (who is not Norman, but some old guy) refusing it.
         * Logan storms out, proclaiming "If you won't help me, I'll just do it by myself!"
         * The player can talk with the leader, who says "It's not my job to give away pokemon! Go fend for yourself!"
     * Player then must go to where Wally would be catching his first pokemon to find Logan on thr ground (sprite upside down).
         * The player talks to Logan, who mumbles "I... did it... all by myself... I... I caught a.... Seedot..."
-        * It's at that moment that Logan's aunt rushes over to find him and to cart him off to the Pokecenter. "You could have been killed!!"
+        * It's at that moment that Logan's mom rushes over to find him and to cart him off to the Pokecenter. "You could have been killed!!"
         * When the player next tries to go to the gym after this, the gym entrance will be blocked by someone claiming that they're filing a lawsuit immedeately with the gym leader.
-    * Scott comes by and harshly judges the player, and gets a tackle to the nuts for his efforts.
-    * Visiting Logan's house, the player can learn that Logan is currently in the center being tended to (until the player visits the woods).
-        * Visiting after, they can learn that Logan has vanished shortly thereafter.
+    * ~~Scott comes by and harshly judges the player, and gets a tackle to the nuts for his efforts.~~ Remove Scott.
+    * Visiting Logan's house, the player can learn that Logan is currently in the center being tended to (until the player completes Rustboro).
+        * Visiting after, they can learn that Logan has vanished.
 * Route 104 -> Peralburgh Woods
     * Player runs into the Devon Corp guy
         * A Team Magma member attacks the guy and in turn the player.
@@ -199,12 +201,12 @@ The game takes place in an alternate world of Pokemon where Pokemon can and do d
     * Logan is arguing with his uncle over coming back home. Has a battle with the player to prove his point.
         * When Logan loses, he chastizes the player for making him look bad, and runs off. The uncle chases after him.
     * Player gets a badge from Wattson
-    * When the player leaves the gym, Scott is there, though keeps his distance. He admonishes the player about what he did in Petalburg. It happens again and Scott leaves with his ego and nuts brused again.
+    * ~~When the player leaves the gym, Scott is there, though keeps his distance. He admonishes the player about what he did in Petalburg. It happens again and Scott leaves with his ego and nuts brused again.~~ Remove Scott.
 * Route 117 -> Vardanturf Town
     * The daycare is closed down due to investigations into abuse.
         * The yard can be walked into, and there's some hidden items there.
-    * Logan's uncle and aunt has a house here. They have a son Charlie, who's boyfriend works in the Rustoford Tunnel. 
-        * If the player clears the tunnel, Charlie's boyfriend will teach the Strength technique.
+    * Logan's uncle and aunt has a house here. They have a son Carver, who's boyfriend works in the Rustoford Tunnel. 
+        * ~~If the player clears the tunnel, Carver's boyfriend will teach the Strength technique.~~
 * Route 111/112 South -> Fiery Path
     * A fight between Team Magma and Team Aqua blocks the cable car entrance.
 * Route 111/112 North
