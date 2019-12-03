@@ -41,3 +41,27 @@ AR/v3
 B58218EB 4197D572
 8E883EFF 92E9660D
 ```
+
+### Emergency Save
+A built-in debugging feature of THE. Enter this as a 1-time code, or disable it immediately after it takes effect. Allows you to save anywhere, as soon as you have overworld control.
+```
+GS/v1
+D2020002 0000AA50
+02020003 00000001
+
+AR/v3
+DE843F40 ED2AFD82
+14726BC8 15915431
+```
+
+### Rename Player
+A built-in debugging feature of THE. Enter this as a 1-time code, or disable it immediately after it takes effect. Brings up a naming screen for the player, as soon as you have overworld control. Also renames the original trainer on all party pokemon, so that they don't disobey.
+```
+GS/v1
+D2020002 0000AA50
+02020003 00000010
+
+AR/v3
+DE843F40 ED2AFD82
+67BBEDEE 3D79A2FB
+```
