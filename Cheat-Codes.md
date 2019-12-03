@@ -24,6 +24,20 @@ GS/v1
 60129984 00002000
 
 AR/v3
-00000000 1804A661
-00002000 00000000
+3F9BEC1E DE928426
+8E883EFF 92E9660D
+```
+
+### Super Walk-through-walls
+Modifies the collision checking code so that map collisions *and* elevation differences are ignored. Edges of the map are still checked, however. With this code, you don't need to find a special spot to walk on to/off of water.
+```
+GS/v1
+60129984 00002000
+60129A34 00002000
+
+AR/v3
+3F9BEC1E DE928426
+8E883EFF 92E9660D
+B58218EB 4197D572
+8E883EFF 92E9660D
 ```
