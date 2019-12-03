@@ -1,6 +1,6 @@
 Since TriHard Emerald is built from source instead of modifying a binary ROM, cheat codes for Vanilla Emerald will not work when used with TriHard Emerald. As such, here are some common cheat codes which are created to work with THE.
 
-GameShark (v1) and ActionReplay MAX (v3) codes are provided where possible. (Codes created using [this online tool](https://gamehacking.org/system/gba))
+GameShark (v1, decrypted) and ActionReplay MAX (v3, encrypted) codes are provided where possible. (Codes created using [this online tool](https://gamehacking.org/system/gba))
 
 ------------------
 # v1.0.11
@@ -13,8 +13,8 @@ D2020002 0000AA50
 02020012 00000001
 
 AR/v3
-92220002 0000AA50
-02020012 00000001
+DE843F40 ED2AFD82
+CC4F3479 1E2A45CA
 ```
 
 ### Walk-through-walls
