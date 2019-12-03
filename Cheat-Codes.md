@@ -47,11 +47,11 @@ A built-in debugging feature of THE. Enter this as a 1-time code, or disable it 
 ```
 GS/v1
 D2020002 0000AA50
-02020003 00000001
+02020004 00000001
 
 AR/v3
 DE843F40 ED2AFD82
-14726BC8 15915431
+41517058 EFE19DD5
 ```
 
 ### Rename Player
@@ -59,9 +59,9 @@ A built-in debugging feature of THE. Enter this as a 1-time code, or disable it 
 ```
 GS/v1
 D2020002 0000AA50
-02020003 00000010
+02020004 00000010
 
 AR/v3
 DE843F40 ED2AFD82
-67BBEDEE 3D79A2FB
+69823E70 B8462030
 ```
